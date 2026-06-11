@@ -1,2 +1,3 @@
 # Smart-college-system
-A chatbot for answerig questions by students regarding attendance,marks and fee due 
+The AI-Powered College Assistant is developed using LangChain Tool Calling Agents.
+The system automatically identifies user queries and invokes the appropriate tool.
